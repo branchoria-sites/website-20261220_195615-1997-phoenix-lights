@@ -1,0 +1,72 @@
+{
+  "generated_at": "2026-12-20T19:53:59",
+  "passed": true,
+  "baseline": {
+    "article_pages": 4,
+    "amazon_specific_pages": 0,
+    "amazon_fallback_pages": 0,
+    "ebay_specific_pages": 0,
+    "ebay_fallback_pages": 0,
+    "pages": {
+      "The_1997_Phoenix_Lights_UFO_sighti_cdcfea": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "The_1997_Phoenix_Lights_UFO_sighti_cdcfea_index": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "The_1997_Phoenix_Lights_UFO_sighti_cdcfea_luke_afb_flare_explanation_2fa2e8": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "The_1997_Phoenix_Lights_UFO_sighti_cdcfea_v_formation_witness_evidence_8b5820": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      }
+    }
+  },
+  "current": {
+    "article_pages": 4,
+    "amazon_specific_pages": 0,
+    "amazon_fallback_pages": 0,
+    "ebay_specific_pages": 0,
+    "ebay_fallback_pages": 0,
+    "pages": {
+      "The_1997_Phoenix_Lights_UFO_sighti_cdcfea": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "The_1997_Phoenix_Lights_UFO_sighti_cdcfea_index": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "The_1997_Phoenix_Lights_UFO_sighti_cdcfea_luke_afb_flare_explanation_2fa2e8": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "The_1997_Phoenix_Lights_UFO_sighti_cdcfea_v_formation_witness_evidence_8b5820": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      }
+    }
+  },
+  "shared_pages_compared": 4,
+  "regressions": []
+}

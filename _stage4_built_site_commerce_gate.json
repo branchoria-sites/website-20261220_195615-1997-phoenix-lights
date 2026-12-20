@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-12-20T20:06:54",
+  "gate": "stage4_built_site_commerce",
+  "mode": "fail",
+  "passed": true,
+  "measured": true,
+  "reason": "",
+  "site_roots": [
+    "D:\\Pholi2\\providers\\freecode\\lane5\\worktree\\output\\_WORKFLOW_2026-12-20_191234\\_stage4_publish_repo_20261220_200640\\_site_local_smoke"
+  ],
+  "html_pages": 11,
+  "rendered_totals": {
+    "amazon_book_cards": 0,
+    "ebay_listing_cards": 9,
+    "affiliate_search_blocks": 0,
+    "total_rendered_commerce_units": 9
+  },
+  "pre_build_totals": {
+    "amazon_book_cards": 0,
+    "ebay_listing_cards": 9,
+    "affiliate_search_blocks": 0,
+    "total_rendered_commerce_units": 9
+  },
+  "census_status": "ok",
+  "defect": ""
+}

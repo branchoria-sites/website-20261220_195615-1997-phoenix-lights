@@ -1,0 +1,389 @@
+{
+  "site_id": "l5-20261220-s1-phoenix-lights",
+  "status": "measured",
+  "pages_read": 4,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "The_1997_Phoenix_Lights_UFO_sighti_cdcfea.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Phoenix Lights: One Night, Two Very Different Sightings",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The night split into two separate sightings",
+            "position": 671,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 975,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1120,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The V-shaped formation: witnesses, scale and silence",
+            "position": 11219,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The 10 pm lights: how flares became the famous footage",
+            "position": 21064,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Official explanations and the limits of the record",
+            "position": 29551,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What remains unidentified—and what does not",
+            "position": 41859,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why the case still shapes UFO reporting",
+            "position": 47483,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 54197,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Large A0 Phoenix Lights UFO UAP Black Triangle Boomerang Wall Art Poster",
+            "position": 59899,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "87. Phoenix Lights UFO Desert Retro Arizona Event Wall Art Poster A1-A4 Poster A",
+            "position": 64687,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Phoenix Lights UFO Arizona 1997 Crowd AI Art Poster 24x36 Luster",
+            "position": 69449,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 73340,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 14,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "The_1997_Phoenix_Lights_UFO_sighti_cdcfea_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "The 1997 Phoenix Lights UFO sightings: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in The 1997 Phoenix Lights UFO sightings",
+            "position": 59,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "The_1997_Phoenix_Lights_UFO_sighti_cdcfea_luke_afb_flare_explanation_2fa2e8.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Do A 10 Flares Explain Phoenix's Famous 10 pm Video?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 913,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1058,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2041,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How A-10 illumination flares look from Phoenix",
+            "position": 3580,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Why distance changes the picture",
+            "position": 7120,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "The range itself",
+            "position": 9064,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Luke Air Force Base's changing account",
+            "position": 13020,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the flare explanation does settle",
+            "position": 17899,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What it leaves unresolved",
+            "position": 20972,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What would change the assessment",
+            "position": 23372,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 26382,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "87. Phoenix Lights UFO Desert Retro Arizona Event Wall Art Poster A1-A4 Poster A",
+            "position": 32100,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Large A0 Phoenix Lights UFO UAP Black Triangle Boomerang Wall Art Poster",
+            "position": 36878,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Phoenix Lights UFO Arizona 1997 Crowd AI Art Poster 24x36 Luster",
+            "position": 41634,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 45525,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 16,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "The_1997_Phoenix_Lights_UFO_sighti_cdcfea_v_formation_witness_evidence_8b5820.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "What Did Arizonans Actually See in the Early V Formation?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 847,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 6142,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 6287,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Witness reports from Henderson to Phoenix",
+            "position": 7283,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the witnesses actually described",
+            "position": 25166,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Scale, silence and the missing radar track",
+            "position": 39852,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Why \"a mile wide\" cannot be taken literally",
+            "position": 39904,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "The silence problem",
+            "position": 45469,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "The radar gap",
+            "position": 51750,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Fife Symington's later account and rival readings",
+            "position": 58053,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Conventional explanations that fit badly, and the flare that does not apply",
+            "position": 68658,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What would change the assessment",
+            "position": 76155,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 82902,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "87. Phoenix Lights UFO Desert Retro Arizona Event Wall Art Poster A1-A4 Poster A",
+            "position": 88620,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Large A0 Phoenix Lights UFO UAP Black Triangle Boomerang Wall Art Poster",
+            "position": 93398,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Phoenix Lights UFO Arizona 1997 Crowd AI Art Poster 24x36 Luster",
+            "position": 98154,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 102045,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 18,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}

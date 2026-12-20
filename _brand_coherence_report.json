@@ -1,0 +1,18 @@
+{
+ "brand_config_error": "",
+ "brand_name": "Phoenix Lights",
+ "brand_tokens_searched": [
+  "phoenix",
+  "lights"
+ ],
+ "full_phrase_match_count": 5,
+ "generated_at": "2026-12-20T19:53:56",
+ "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...<h1 class=\"home-structure-intro-title\">phoenix lights: one night, two very different sighting...\"; pages/The_1997_Phoenix_Lights_UFO_sighti_cdcfea.md: \"...rl }}\" alt=\"overview image for the 1997 phoenix lights ufo sightings\" width=\"1344\" height=\"768...\"; pages/The_1997_Phoenix_Lights_UFO_sighti_cdcfea_index.md: \"## explore topics in the 1997 phoenix lights ufo sightings the following pages expa...\"; pages/The_1997_Phoenix_Lights_UFO_sighti_cdcfea_luke_afb_flare_explanation_2fa2e8.md: \"...ss=\"article-branch-link-short\">the 1997 phoenix lights ufo sightings</span><span class=\"articl...\"; pages/The_1997_Phoenix_Lights_UFO_sighti_cdcfea_v_formation_witness_evidence_8b5820.md: \"...nt on 13 march 1997 is the half of the [phoenix lights]({{ 'the-1997-phoenix-lights-ufo-sighti...\"",
+ "page_sources_scanned": 5,
+ "page_sources_unread": 0,
+ "page_sources_unread_paths": [],
+ "schema_version": 2,
+ "token_match_count": 0,
+ "verdict": "coherent",
+ "warning": false
+}

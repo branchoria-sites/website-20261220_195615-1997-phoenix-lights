@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.2",
+  "site": {
+    "id": "l5-20261220-s1-phoenix-lights",
+    "identity_source": "legacy_job_id",
+    "network": "unassigned",
+    "title": "Phoenix Lights",
+    "canonical_url": "",
+    "description": "Practical guides on Phoenix Lights, organized for fast browsing and comparison.",
+    "primary_focus_id": "ufo",
+    "focus_ids": [
+      "ufo",
+      "history"
+    ],
+    "primary_topic_ids": [],
+    "primary_subject_ids": [
+      "subject:phoenix-lights"
+    ]
+  },
+  "release_id": "release-a43c83f5f5f29057c8b6",
+  "previous_release_id": "release-a43c83f5f5f29057c8b6",
+  "generated_at": "2026-12-20T19:53:42Z",
+  "entity_entrypoints": [
+    {
+      "entity_id": "subject:phoenix-lights",
+      "page_id": "l5-20261220-s1-phoenix-lights:page:9d384f9e3053130af77d5c20",
+      "role": "canonical_subject_entrypoint"
+    }
+  ],
+  "pages": [
+    {
+      "id": "l5-20261220-s1-phoenix-lights:page:9d384f9e3053130af77d5c20",
+      "logical_id": "the-1997-phoenix-lights-ufo-sighti-cdcfea",
+      "identity_source": "article_manifest",
+      "canonical_url": "/the-1997-phoenix-lights-ufo-sightings/",
+      "title": "Phoenix Lights: One Night, Two Very Different Sightings",
+      "summary": "The Phoenix Lights were not a single event. On the night of 13 March 1997, witnesses across Nevada and Arizona reported two distinct phenomena: an earlier, silent V-shaped formation that crossed the region between roughly 7:30 and 8:30 pm, and a later series of bright lights seen over Phoenix around 10 pm.",
+      "hierarchy": {
+        "level": 1,
+        "parent_id": null
+      },
+      "tags": [
+        "the-1997-phoenix-lights-ufo-sightings"
+      ],
+      "entities": [],
+      "entity_ids": [
+        "subject:phoenix-lights"
+      ],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:34c86f8a841d17f779f39d1627c8cd35a982fb8c7d7e1da30bd499eae27b8385",
+      "reconciliation_fingerprint": "sha256:2aab83b7da53937ecc86d2f518df9373ce56c16d5d64d0bfd7087be9c8da73d2",
+      "updated_at": "2026-12-20T19:41:59Z",
+      "primary_entity_ids": [
+        "subject:phoenix-lights"
+      ],
+      "entity_entrypoint_ids": [
+        "subject:phoenix-lights"
+      ]
+    },
+    {
+      "id": "l5-20261220-s1-phoenix-lights:page:97e4b6d648f63a5deaa61400",
+      "logical_id": "the-1997-phoenix-lights-ufo-sighti-cdcfea:index",
+      "identity_source": "generated_parent_logical_id",
+      "canonical_url": "/the-1997-phoenix-lights-ufo-sightings/contents/",
+      "title": "All Topics",
+      "summary": "Guide to sub-topic pages of The 1997 Phoenix Lights UFO sightings, covering Flare Explanation and V Formation.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l5-20261220-s1-phoenix-lights:page:9d384f9e3053130af77d5c20"
+      },
+      "tags": [],
+      "entities": [],
+      "entity_ids": [
+        "subject:phoenix-lights"
+      ],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:302bba219ab63a6176eda9a59f9e8cdb5122247edf1361f54075ff161bcfd432",
+      "reconciliation_fingerprint": "sha256:69dbc5b8516e2a2a506ccd7e378acad2cb5d0e1933de024a6fb083964d62b8ac",
+      "updated_at": "2026-12-20",
+      "contextual_entity_ids": [
+        "subject:phoenix-lights"
+      ]
+    },
+    {
+      "id": "l5-20261220-s1-phoenix-lights:page:0e6b2946a6e4652edd372c43",
+      "logical_id": "the-1997-phoenix-lights-ufo-sighti-cdcfea-luke-afb-flare-explanation-2fa2e8",
+      "identity_source": "article_manifest",
+      "canonical_url": "/do-a-10-flares-explain-phoenixs-famous/",
+      "title": "Flare Explanation",
+      "summary": "The 10 pm Phoenix Lights footage matches A-10 illumination flares, but that explanation does not account for the earlier formation.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l5-20261220-s1-phoenix-lights:page:9d384f9e3053130af77d5c20"
+      },
+      "tags": [
+        "the-1997-phoenix-lights-ufo-sightings",
+        "flare-explanation"
+      ],
+      "entities": [],
+      "entity_ids": [
+        "subject:phoenix-lights"
+      ],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:339a5083f49d528cb671a80b48dcf29788a89953041de37db1a9569178d857be",
+      "reconciliation_fingerprint": "sha256:646039b334f14f40454f9936441676a351da347933f3d537e675be1022433e0d",
+      "updated_at": "2026-12-20T19:42:04Z",
+      "contextual_entity_ids": [
+        "subject:phoenix-lights"
+      ]
+    },
+    {
+      "id": "l5-20261220-s1-phoenix-lights:page:72abe056fd8e562ec53568d7",
+      "logical_id": "the-1997-phoenix-lights-ufo-sighti-cdcfea-v-formation-witness-evidence-8b5820",
+      "identity_source": "article_manifest",
+      "canonical_url": "/what-did-arizonans-actually-see/",
+      "title": "V Formation",
+      "summary": "Witness accounts describe a silent, wide V formation crossing Arizona hours before the later lights over Phoenix.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l5-20261220-s1-phoenix-lights:page:9d384f9e3053130af77d5c20"
+      },
+      "tags": [
+        "the-1997-phoenix-lights-ufo-sightings",
+        "v-formation"
+      ],
+      "entities": [],
+      "entity_ids": [
+        "subject:phoenix-lights"
+      ],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:1d8338f3b34262cecaac666525aa08c6c7f96c417112928f9eb593c361ccea2a",
+      "reconciliation_fingerprint": "sha256:57a0f1a5be27c81ae632e24bbcd22268cb73d6e853f5bd016e6c5fe888dbb391",
+      "updated_at": "2026-12-20T19:42:04Z",
+      "contextual_entity_ids": [
+        "subject:phoenix-lights"
+      ]
+    }
+  ]
+}

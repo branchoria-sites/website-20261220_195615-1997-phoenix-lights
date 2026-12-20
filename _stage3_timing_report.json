@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "page_count": 3,
+  "total_page_seconds": 38.1961,
+  "average_page_seconds": 12.732,
+  "phase_totals_seconds": {
+    "media_svg": 32.4519,
+    "monetization": 4.1685,
+    "content_assembly": 0.7017,
+    "quality_write": 0.5659,
+    "preparation": 0.0962,
+    "internal_links": 0.09,
+    "content_cleanup_final": 0.0894,
+    "youtube": 0.0308,
+    "content_cleanup_initial": 0.0016
+  },
+  "slowest_pages": [
+    {
+      "base_name": "The_1997_Phoenix_Lights_UFO_sighti_cdcfea_luke_afb_flare_explanation_2fa2e8",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 13.1009,
+      "phases": {
+        "preparation": 0.0336,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.026,
+        "content_cleanup_final": 0.0264,
+        "media_svg": 11.1049,
+        "youtube": 0.0131,
+        "content_assembly": 0.1345,
+        "monetization": 1.6419,
+        "quality_write": 0.12
+      }
+    },
+    {
+      "base_name": "The_1997_Phoenix_Lights_UFO_sighti_cdcfea_v_formation_witness_evidence_8b5820",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 12.5721,
+      "phases": {
+        "preparation": 0.0345,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.0324,
+        "content_cleanup_final": 0.0367,
+        "media_svg": 10.7492,
+        "youtube": 0.0033,
+        "content_assembly": 0.2781,
+        "monetization": 1.2433,
+        "quality_write": 0.194
+      }
+    },
+    {
+      "base_name": "The_1997_Phoenix_Lights_UFO_sighti_cdcfea",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 12.5231,
+      "phases": {
+        "preparation": 0.0281,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0316,
+        "content_cleanup_final": 0.0263,
+        "media_svg": 10.5978,
+        "youtube": 0.0144,
+        "content_assembly": 0.2891,
+        "monetization": 1.2833,
+        "quality_write": 0.2519
+      }
+    }
+  ],
+  "pages": [
+    {
+      "base_name": "The_1997_Phoenix_Lights_UFO_sighti_cdcfea",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 12.5231,
+      "phases": {
+        "preparation": 0.0281,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0316,
+        "content_cleanup_final": 0.0263,
+        "media_svg": 10.5978,
+        "youtube": 0.0144,
+        "content_assembly": 0.2891,
+        "monetization": 1.2833,
+        "quality_write": 0.2519
+      }
+    },
+    {
+      "base_name": "The_1997_Phoenix_Lights_UFO_sighti_cdcfea_luke_afb_flare_explanation_2fa2e8",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 13.1009,
+      "phases": {
+        "preparation": 0.0336,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.026,
+        "content_cleanup_final": 0.0264,
+        "media_svg": 11.1049,
+        "youtube": 0.0131,
+        "content_assembly": 0.1345,
+        "monetization": 1.6419,
+        "quality_write": 0.12
+      }
+    },
+    {
+      "base_name": "The_1997_Phoenix_Lights_UFO_sighti_cdcfea_v_formation_witness_evidence_8b5820",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 12.5721,
+      "phases": {
+        "preparation": 0.0345,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.0324,
+        "content_cleanup_final": 0.0367,
+        "media_svg": 10.7492,
+        "youtube": 0.0033,
+        "content_assembly": 0.2781,
+        "monetization": 1.2433,
+        "quality_write": 0.194
+      }
+    }
+  ],
+  "timed_pages": 3,
+  "denominator_scope": "timed_pages_only",
+  "parallel": {
+    "enabled": true,
+    "mode": "process",
+    "worker_count": 3,
+    "workers_raw": "auto",
+    "max_workers": 3,
+    "progress_interval_seconds": 60.0,
+    "queued_rebuild_pages": 3,
+    "reused_pages": 0,
+    "rebuilt_pages": 3,
+    "error_pages": 0,
+    "page_work_wall_seconds": 25.927,
+    "rebuilt_pages_per_minute": 6.9426,
+    "queued_rebuild_pages_per_minute": 6.9426,
+    "apparent_page_work_speedup": 1.4732,
+    "youtube_cache_prepare": {
+      "entries": 2,
+      "updated": false,
+      "elapsed_seconds": 0.0005
+    },
+    "process_worker_diagnostics": {
+      "completed_pages": 3,
+      "successful_pages": 3,
+      "failed_pages": 0,
+      "worker_summary": {
+        "54304": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 12.532,
+          "max_worker_seconds": 12.532,
+          "last_base_name": "The_1997_Phoenix_Lights_UFO_sighti_cdcfea"
+        },
+        "24264": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 13.107,
+          "max_worker_seconds": 13.107,
+          "last_base_name": "The_1997_Phoenix_Lights_UFO_sighti_cdcfea_luke_afb_flare_explanation_2fa2e8"
+        },
+        "18404": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 12.5807,
+          "max_worker_seconds": 12.5807,
+          "last_base_name": "The_1997_Phoenix_Lights_UFO_sighti_cdcfea_v_formation_witness_evidence_8b5820"
+        }
+      },
+      "slowest_worker_pages": [
+        {
+          "base_name": "The_1997_Phoenix_Lights_UFO_sighti_cdcfea_luke_afb_flare_explanation_2fa2e8",
+          "level": 2,
+          "success": true,
+          "worker_pid": 24264,
+          "worker_duration_seconds": 13.107,
+          "total_seconds": 13.1009,
+          "worker_started_at_utc": "2026-12-20T19:53:23.831936Z",
+          "worker_finished_at_utc": "2026-12-20T19:53:36.932893Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "The_1997_Phoenix_Lights_UFO_sighti_cdcfea_v_formation_witness_evidence_8b5820",
+          "level": 2,
+          "success": true,
+          "worker_pid": 18404,
+          "worker_duration_seconds": 12.5807,
+          "total_seconds": 12.5721,
+          "worker_started_at_utc": "2026-12-20T19:53:28.637291Z",
+          "worker_finished_at_utc": "2026-12-20T19:53:41.209401Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "The_1997_Phoenix_Lights_UFO_sighti_cdcfea",
+          "level": 1,
+          "success": true,
+          "worker_pid": 54304,
+          "worker_duration_seconds": 12.532,
+          "total_seconds": 12.5231,
+          "worker_started_at_utc": "2026-12-20T19:53:19.558399Z",
+          "worker_finished_at_utc": "2026-12-20T19:53:32.081511Z",
+          "result_merge_seconds": 0.0
+        }
+      ]
+    }
+  }
+}
