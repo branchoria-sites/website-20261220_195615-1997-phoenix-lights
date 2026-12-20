@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://branchoria-sites.github.io/website-20261220_195615-1997-phoenix-lights/sitemap.xml
+Sitemap: http://phoenix-lights.branchoria.com/sitemap.xml
